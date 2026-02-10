@@ -1,0 +1,185 @@
+.navbar {
+  --navbar-bg: var(--primary-white);
+  --navbar-text: var(--red-1);
+  --navbar-text-muted: var(--red-2);
+  --navbar-border: rgba(120, 0, 0, 0.2);
+  --navbar-btn-hover: rgba(120, 0, 0, 0.08);
+  --navbar-search-bg: rgba(120, 0, 0, 0.06);
+  --navbar-search-placeholder: rgba(193, 18, 31, 0.5);
+  --navbar-badge: var(--red-2);
+
+  background: var(--navbar-bg);
+  color: var(--navbar-text);
+  padding: 0.75rem 1.5rem;
+  border-bottom: 1px solid var(--navbar-border);
+  min-height: 56px;
+  display: flex;
+  align-items: center;
+}
+
+.navbar__login {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+}
+
+.navbar__login .MuiButton-root {
+  color: var(--navbar-text);
+  background: var(--red-1);
+  color: var(--primary-white);
+  padding: 0.5rem 1rem;
+  border-radius: 9999px;
+  font-weight: 600;
+  font-size: 0.875rem;
+  text-transform: none;
+  gap: 0.5rem;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.navbar__login .MuiButton-root:hover {
+  background: var(--red-2);
+}
+
+.navbar__login .MuiButton-root .MuiSvgIcon-root,
+.navbar__login .MuiButton-root svg {
+  font-size: 1.25rem;
+  color: var(--primary-white);
+  fill: var(--primary-white);
+}
+
+.navbar__login .MuiButton-root svg path,
+.navbar__login .MuiButton-root svg circle,
+.navbar__login .MuiButton-root svg rect {
+  fill: var(--primary-white);
+}
+
+/* Logged-in layout */
+.navbar__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  width: 100%;
+  background: var(--navbar-bg);
+}
+
+.navbar__title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--navbar-text);
+  margin: 0;
+  flex-shrink: 0;
+}
+
+.navbar__right {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex: 1;
+  min-width: 0;
+  justify-content: flex-end;
+}
+
+.navbar__icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background-color: var(--navbar-bg);
+  color: var(--navbar-text);
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.navbar__icon-btn:hover {
+  background: var(--navbar-btn-hover);
+  color: var(--navbar-text);
+}
+
+.navbar__icon-btn svg {
+  font-size: 1.5rem;
+  color: var(--navbar-text);
+  fill: var(--navbar-text);
+}
+
+.navbar__icon-btn svg path,
+.navbar__icon-btn svg circle,
+.navbar__icon-btn svg rect {
+  fill: var(--navbar-text);
+}
+
+.navbar__icon-btn:hover svg,
+.navbar__icon-btn:hover svg path,
+.navbar__icon-btn:hover svg circle,
+.navbar__icon-btn:hover svg rect {
+  fill: var(--navbar-text);
+}
+
+.navbar__badge {
+  position: absolute;
+  top: 0.35rem;
+  right: 0.35rem;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: var(--navbar-badge);
+  border: 2px solid var(--navbar-bg);
+}
+
+.navbar__search-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex: 1;
+  max-width: 320px;
+  min-width: 160px;
+  padding: 0.5rem 0.875rem;
+  border-radius: 10px;
+  background: var(--navbar-search-bg);
+  border: 1px solid var(--navbar-border);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.navbar__search-wrap:focus-within {
+  border-color: var(--navbar-text-muted);
+  box-shadow: 0 0 0 2px rgba(193, 18, 31, 0.2);
+}
+
+.navbar__search-icon {
+  font-size: 1.25rem;
+  color: var(--navbar-search-placeholder);
+  fill: var(--navbar-search-placeholder);
+  flex-shrink: 0;
+}
+
+.navbar__search {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  background: transparent;
+  font-size: 0.9375rem;
+  color: var(--navbar-text);
+  outline: none;
+}
+
+.navbar__search::placeholder {
+  color: var(--navbar-search-placeholder);
+}
+
+.navbar__search-wrap svg path,
+.navbar__search-wrap svg circle {
+  fill: var(--navbar-search-placeholder);
+}
+
+.navbar__search-wrap:focus-within .navbar__search-icon,
+.navbar__search-wrap:focus-within svg path,
+.navbar__search-wrap:focus-within svg circle {
+  fill: var(--navbar-text-muted);
+  color: var(--navbar-text-muted);
+}

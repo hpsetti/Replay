@@ -1,0 +1,119 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+
+:root {
+  /* global scope */
+
+  /* primitive colors */
+
+  --white: #fff;
+  --black: #000;
+
+  /* primary colors */
+  --red-1: #780000;
+  --red-2: #c1121f;
+  --primary-white: #fdf0d5;
+  --blue-1: #003049;
+  --blue-2: #669bbc;
+}
+body {
+  background: var(--blue-1);
+  font-family: "Open Sans", sans-serif;
+}
+/* ========== Utility classes ========== */
+
+/* Background */
+.bg-white {
+  background-color: var(--white);
+}
+.bg-black {
+  background-color: var(--black);
+}
+.bg-red-1 {
+  background-color: var(--red-1);
+}
+.bg-red-2 {
+  background-color: var(--red-2);
+}
+.bg-primary-white {
+  background-color: var(--primary-white);
+}
+.bg-blue-1 {
+  background-color: var(--blue-1);
+}
+.bg-blue-2 {
+  background-color: var(--blue-2);
+}
+
+/* Text color */
+.text-white {
+  color: var(--white);
+}
+.text-black {
+  color: var(--black);
+}
+.text-red-1 {
+  color: var(--red-1);
+}
+.text-red-2 {
+  color: var(--red-2);
+}
+.text-primary-white {
+  color: var(--primary-white);
+}
+.text-blue-1 {
+  color: var(--blue-1);
+}
+.text-blue-2 {
+  color: var(--blue-2);
+}
+
+/* Border color */
+.border-white {
+  border-color: var(--white);
+}
+.border-black {
+  border-color: var(--black);
+}
+.border-red-1 {
+  border-color: var(--red-1);
+}
+.border-red-2 {
+  border-color: var(--red-2);
+}
+.border-primary-white {
+  border-color: var(--primary-white);
+}
+.border-blue-1 {
+  border-color: var(--blue-1);
+}
+.border-blue-2 {
+  border-color: var(--blue-2);
+}
+
+/* Fill (e.g. SVG icons) */
+.fill-white {
+  fill: var(--white);
+}
+.fill-black {
+  fill: var(--black);
+}
+.fill-red-1 {
+  fill: var(--red-1);
+}
+.fill-red-2 {
+  fill: var(--red-2);
+}
+.fill-primary-white {
+  fill: var(--primary-white);
+}
+.fill-blue-1 {
+  fill: var(--blue-1);
+}
+.fill-blue-2 {
+  fill: var(--blue-2);
+}
+
+.home {
+  display: flex;
+  padding-bottom: 80px; /* space for fixed playerbar */
+}
