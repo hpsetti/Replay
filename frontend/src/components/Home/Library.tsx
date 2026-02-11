@@ -1,25 +1,22 @@
 import { useState, useEffect } from "react";
-import { useSelector, useDispatch } from "react-redux";
+import { useDispatch } from "react-redux";
+import { IoMusicalNotes } from "react-icons/io5";
 import { setCurrentSong } from "../../store/currentSongSlice";
+import type { Song } from "../../store/currentSongSlice";
 
 import sampleSongData from "../../utils/sampleSongData.json";
 import "./styles/Library.css";
 
 function Library() {
-  const [songsList, setSongsList] = useState([]);
-  // const [currentSong, setCurrentSong] = useState();
+  const [songsList, setSongsList] = useState<Song[]>([]);
   const dispatch = useDispatch();
   useEffect(() => {
-    setTimeout(() => {
-      setSongsList([...sampleSongData]);
-    }, 5000);
-  }, [songsList]);
+    setSongsList([...(sampleSongData as Song[])]);
+  }, []);
 
-  const selectSong = (id) => {
+  const selectSong = (id: string) => {
     const selected = songsList.find((item) => item.id === id);
-    // setCurrentSong(selected);
-    dispatch(setCurrentSong(selected));
-    console.log(selected);
+    if (selected) dispatch(setCurrentSong(selected));
   };
   return (
     <div className="library">
@@ -38,11 +35,17 @@ function Library() {
               onClick={() => selectSong(item.id)}
             >
               <div className="library__card-image-wrap">
-                <img
-                  src={item.coverUrl}
-                  alt=""
-                  className="library__card-image"
-                />
+                {item.coverUrl ? (
+                  <img
+                    src={item.coverUrl}
+                    alt=""
+                    className="library__card-image"
+                  />
+                ) : (
+                  <div className="library__card-placeholder" aria-hidden="true">
+                    <IoMusicalNotes className="library__card-placeholder-icon" />
+                  </div>
+                )}
               </div>
               <h3 className="library__card-title">{item.title}</h3>
               <p className="library__card-description">

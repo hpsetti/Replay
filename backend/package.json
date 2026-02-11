@@ -4,10 +4,14 @@
   "scripts": {
     "build": "nitro build",
     "dev": "nitro dev",
-    "preview": "node .output/server/index.mjs"
+    "preview": "node .output/server/index.mjs",
+    "scan": "node scripts/scan-and-update.mjs"
   },
   "devDependencies": {
     "h3": "^1.15.4",
     "nitropack": "^2.12.4"
+  },
+  "dependencies": {
+    "music-metadata": "^11.12.0"
   }
 }

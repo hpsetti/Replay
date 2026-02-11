@@ -1,8 +1,17 @@
 import { createSlice } from "@reduxjs/toolkit";
 import type { PayloadAction } from "@reduxjs/toolkit";
 
+export interface Song {
+  id: string;
+  title: string;
+  artist: string;
+  album: string;
+  duration: number;
+  coverUrl: string;
+}
+
 export interface CurrentSongState {
-  song: Object;
+  song: Partial<Song>;
 }
 
 const initialState: CurrentSongState = {
@@ -13,7 +22,7 @@ export const currentSongSlice = createSlice({
   name: "currentSong",
   initialState,
   reducers: {
-    setCurrentSong: (state, action: PayloadAction<Object>) => {
+    setCurrentSong: (state, action: PayloadAction<Partial<Song>>) => {
       state.song = action.payload;
     },
     // increment: (state) => {

@@ -1,442 +1,354 @@
 [
   {
     "id": "1",
-    "title": "Bohemian Rhapsody",
-    "artist": "Queen",
-    "album": "A Night at the Opera",
-    "duration": 354,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/9/9f/Queen_A_Night_At_The_Opera.png/220px-Queen_A_Night_At_The_Opera.png"
+    "title": "Correale - 9000 Km",
+    "artist": "Unknown Artist",
+    "album": "Unknown Album",
+    "duration": 168,
+    "coverUrl": ""
   },
   {
     "id": "2",
-    "title": "Blinding Lights",
-    "artist": "The Weeknd",
-    "album": "After Hours",
-    "duration": 200,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/c/c1/The_Weeknd_-_After_Hours.png"
+    "title": "EDEN - End Credits [Instrumental]",
+    "artist": "Unknown Artist",
+    "album": "Unknown Album",
+    "duration": 241,
+    "coverUrl": ""
   },
   {
     "id": "3",
-    "title": "Shape of You",
-    "artist": "Ed Sheeran",
-    "album": "÷ (Divide)",
-    "duration": 234,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/4/45/Divide_cover.png/220px-Divide_cover.png"
+    "title": "EDEN - sex [Instrumental]",
+    "artist": "Unknown Artist",
+    "album": "Unknown Album",
+    "duration": 219,
+    "coverUrl": ""
   },
   {
     "id": "4",
-    "title": "Levitating",
-    "artist": "Dua Lipa",
-    "album": "Future Nostalgia",
-    "duration": 203,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/f/f5/Dua_Lipa_-_Future_Nostalgia.png"
+    "title": "Linkin Park - Animals (New Song 2015) Banerism Remix",
+    "artist": "Unknown Artist",
+    "album": "Unknown Album",
+    "duration": 185,
+    "coverUrl": ""
   },
   {
     "id": "5",
-    "title": "Stairway to Heaven",
-    "artist": "Led Zeppelin",
-    "album": "Led Zeppelin IV",
-    "duration": 482,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/2/26/Led_Zeppelin_-_Led_Zeppelin_IV.jpg"
+    "title": "Looking For An Answer [Live from the Hollywood Bowl 2017] - Linkin Park",
+    "artist": "Unknown Artist",
+    "album": "Unknown Album",
+    "duration": 234,
+    "coverUrl": ""
   },
   {
     "id": "6",
-    "title": "Wonderwall",
-    "artist": "Oasis",
-    "album": "(What's the Story) Morning Glory?",
-    "duration": 276,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/4/4f/Oasis_-_%28What%27s_the_Story%29_Morning_Glory%3F.png/220px-Oasis_-_%28What%27s_the_Story%29_Morning_Glory%3F.png"
+    "title": "Manila Killa - Run Away",
+    "artist": "Unknown Artist",
+    "album": "Unknown Album",
+    "duration": 188,
+    "coverUrl": ""
   },
   {
     "id": "7",
-    "title": "Don't Look Back in Anger",
-    "artist": "Oasis",
-    "album": "(What's the Story) Morning Glory?",
-    "duration": 288,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/4/4f/Oasis_-_%28What%27s_the_Story%29_Morning_Glory%3F.png/220px-Oasis_-_%28What%27s_the_Story%29_Morning_Glory%3F.png"
+    "title": "Mike Shinoda - Prove You Wrong (Official Audio) (Unrealesed Song)",
+    "artist": "Unknown Artist",
+    "album": "Unknown Album",
+    "duration": 209,
+    "coverUrl": ""
   },
   {
     "id": "8",
-    "title": "Champagne Supernova",
-    "artist": "Oasis",
-    "album": "(What's the Story) Morning Glory?",
-    "duration": 467,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/4/4f/Oasis_-_%28What%27s_the_Story%29_Morning_Glory%3F.png/220px-Oasis_-_%28What%27s_the_Story%29_Morning_Glory%3F.png"
+    "title": "Mike Shinoda - What The Words Meant (Official Audio) (Unrealesed Song)",
+    "artist": "Unknown Artist",
+    "album": "Unknown Album",
+    "duration": 209,
+    "coverUrl": ""
   },
   {
     "id": "9",
-    "title": "In the End",
-    "artist": "Linkin Park",
-    "album": "Hybrid Theory",
-    "duration": 216,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/2/2a/Linkin_Park_Hybrid_Theory_Album_Cover.jpg/220px-Linkin_Park_Hybrid_Theory_Album_Cover.jpg"
+    "title": "Shakermaker",
+    "artist": "Oasis",
+    "album": "Definitely Maybe",
+    "duration": 309,
+    "coverUrl": ""
   },
   {
     "id": "10",
-    "title": "Numb",
-    "artist": "Linkin Park",
-    "album": "Meteora",
-    "duration": 187,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/0/0c/Linkin_Park_Meteora_Album_Cover.jpg/220px-Linkin_Park_Meteora_Album_Cover.jpg"
+    "title": "Dead In The Water (Live at RTÉ 2FM Studios Dublin) (Official Lyric Video)",
+    "artist": "Unknown Artist",
+    "album": "Unknown Album",
+    "duration": 332,
+    "coverUrl": ""
   },
   {
     "id": "11",
-    "title": "Crawling",
-    "artist": "Linkin Park",
-    "album": "Hybrid Theory",
-    "duration": 209,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/2/2a/Linkin_Park_Hybrid_Theory_Album_Cover.jpg/220px-Linkin_Park_Hybrid_Theory_Album_Cover.jpg"
+    "title": "Liam Gallagher - Greedy Soul (Live At Air Studios)",
+    "artist": "Unknown Artist",
+    "album": "Unknown Album",
+    "duration": 222,
+    "coverUrl": ""
   },
   {
     "id": "12",
-    "title": "What I've Done",
-    "artist": "Linkin Park",
-    "album": "Minutes to Midnight",
-    "duration": 206,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/b/b2/Linkin_Park_-_Minutes_to_Midnight.jpg/220px-Linkin_Park_-_Minutes_to_Midnight.jpg"
+    "title": "Noel Gallagher's (Oasis) - Wonderwall (Live Acoustic Version)",
+    "artist": "Unknown Artist",
+    "album": "Unknown Album",
+    "duration": 311,
+    "coverUrl": ""
   },
   {
     "id": "13",
-    "title": "Basket Case",
-    "artist": "Green Day",
-    "album": "Dookie",
-    "duration": 183,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/4/4b/Green_Day_-_Dookie_cover.jpg/220px-Green_Day_-_Dookie_cover.jpg"
+    "title": "Noel Gallagher's High Flying Birds - Stop Crying Your Heart Out - Live at The Isle of Wight Fest",
+    "artist": "Unknown Artist",
+    "album": "Unknown Album",
+    "duration": 267,
+    "coverUrl": ""
   },
   {
     "id": "14",
-    "title": "American Idiot",
-    "artist": "Green Day",
-    "album": "American Idiot",
-    "duration": 174,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/4/4d/Green_Day_-_American_Idiot.png/220px-Green_Day_-_American_Idiot.png"
+    "title": "Oasis 'She Is Love'",
+    "artist": "Unknown Artist",
+    "album": "Unknown Album",
+    "duration": 189,
+    "coverUrl": ""
   },
   {
     "id": "15",
-    "title": "Boulevard of Broken Dreams",
-    "artist": "Green Day",
-    "album": "American Idiot",
-    "duration": 290,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/4/4d/Green_Day_-_American_Idiot.png/220px-Green_Day_-_American_Idiot.png"
+    "title": "Oasis - Heroes",
+    "artist": "Unknown Artist",
+    "album": "Unknown Album",
+    "duration": 251,
+    "coverUrl": ""
   },
   {
     "id": "16",
-    "title": "Wake Me Up When September Ends",
-    "artist": "Green Day",
-    "album": "American Idiot",
-    "duration": 285,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/4/4d/Green_Day_-_American_Idiot.png/220px-Green_Day_-_American_Idiot.png"
+    "title": "Oasis - Shock of Lightning",
+    "artist": "Unknown Artist",
+    "album": "Unknown Album",
+    "duration": 310,
+    "coverUrl": ""
   },
   {
     "id": "17",
-    "title": "Good Riddance (Time of Your Life)",
-    "artist": "Green Day",
-    "album": "Nimrod",
-    "duration": 178,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/4/42/Green_Day_-_Nimrod.jpg/220px-Green_Day_-_Nimrod.jpg"
+    "title": "Won`t Let You Down",
+    "artist": "Oasis",
+    "album": "Lyla",
+    "duration": 168,
+    "coverUrl": ""
   },
   {
     "id": "18",
-    "title": "Smells Like Teen Spirit",
-    "artist": "Nirvana",
-    "album": "Nevermind",
-    "duration": 301,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/b/b7/NirvanaNevermindalbumcover.jpg/220px-NirvanaNevermindalbumcover.jpg"
+    "title": "Porter Robinson  Madeon - Shelter (ichibanhm1 Remix)",
+    "artist": "Unknown Artist",
+    "album": "Unknown Album",
+    "duration": 251,
+    "coverUrl": ""
   },
   {
     "id": "19",
-    "title": "Come As You Are",
-    "artist": "Nirvana",
-    "album": "Nevermind",
-    "duration": 219,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/b/b7/NirvanaNevermindalbumcover.jpg/220px-NirvanaNevermindalbumcover.jpg"
+    "title": "The Eden Project - Fallin",
+    "artist": "Unknown Artist",
+    "album": "Unknown Album",
+    "duration": 232,
+    "coverUrl": ""
   },
   {
     "id": "20",
-    "title": "Lithium",
-    "artist": "Nirvana",
-    "album": "Nevermind",
-    "duration": 257,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/b/b7/NirvanaNevermindalbumcover.jpg/220px-NirvanaNevermindalbumcover.jpg"
+    "title": "The Eden Project - Man Down",
+    "artist": "Unknown Artist",
+    "album": "Unknown Album",
+    "duration": 315,
+    "coverUrl": ""
   },
   {
     "id": "21",
-    "title": "Yellow",
-    "artist": "Coldplay",
-    "album": "Parachutes",
-    "duration": 266,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/2/2a/Parachutes_Coldplay.png/220px-Parachutes_Coldplay.png"
+    "title": "The Eden Project - Say Something",
+    "artist": "Unknown Artist",
+    "album": "Unknown Album",
+    "duration": 270,
+    "coverUrl": ""
   },
   {
     "id": "22",
-    "title": "Fix You",
-    "artist": "Coldplay",
-    "album": "X&Y",
-    "duration": 294,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/5/5d/Coldplay_X%26Y.svg/220px-Coldplay_X%26Y.svg.png"
+    "title": "The Eden Project - XO [Instrumental]",
+    "artist": "Unknown Artist",
+    "album": "Unknown Album",
+    "duration": 160,
+    "coverUrl": ""
   },
   {
     "id": "23",
-    "title": "The Scientist",
-    "artist": "Coldplay",
-    "album": "A Rush of Blood to the Head",
-    "duration": 309,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/4/42/Coldplay_-_A_Rush_of_Blood_to_the_Head.png/220px-Coldplay_-_A_Rush_of_Blood_to_the_Head.png"
+    "title": "The Eden Project - drowning. (Low Pitch)",
+    "artist": "Unknown Artist",
+    "album": "Unknown Album",
+    "duration": 258,
+    "coverUrl": ""
   },
   {
     "id": "24",
-    "title": "Viva la Vida",
-    "artist": "Coldplay",
-    "album": "Viva la Vida or Death and All His Friends",
-    "duration": 242,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/2/25/Viva_la_Vida_or_Death_and_All_His_Friends.jpg/220px-Viva_la_Vida_or_Death_and_All_His_Friends.jpg"
+    "title": "Bittersweet Symphony",
+    "artist": "The Verve",
+    "album": "Urban Hymns",
+    "duration": 358,
+    "coverUrl": ""
   },
   {
     "id": "25",
-    "title": "Creep",
-    "artist": "Radiohead",
-    "album": "Pablo Honey",
-    "duration": 238,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/4/42/Radiohead.pablohoney.albumart.jpg/220px-Radiohead.pablohoney.albumart.jpg"
+    "title": "Tritonal - Never Be The Same (Crystal Skies Remix)",
+    "artist": "Unknown Artist",
+    "album": "Unknown Album",
+    "duration": 220,
+    "coverUrl": ""
   },
   {
     "id": "26",
-    "title": "Karma Police",
-    "artist": "Radiohead",
-    "album": "OK Computer",
-    "duration": 262,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/b/bb/Radioheadokcomputer.png/220px-Radioheadokcomputer.png"
+    "title": "Stressed Out [FazMusic.Net]",
+    "artist": "Twenty One Pilots [FazMusic.Net]",
+    "album": "US Billboard Top 100 Single Charts (11.06.16)",
+    "duration": 202,
+    "coverUrl": ""
   },
   {
     "id": "27",
-    "title": "Paranoid Android",
-    "artist": "Radiohead",
-    "album": "OK Computer",
-    "duration": 387,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/b/bb/Radioheadokcomputer.png/220px-Radioheadokcomputer.png"
+    "title": "Chlorine [FazMusic.Net]",
+    "artist": "twenty one pilots [FazMusic.Net]",
+    "album": "Trench",
+    "duration": 325,
+    "coverUrl": ""
   },
   {
     "id": "28",
-    "title": "Everlong",
-    "artist": "Foo Fighters",
-    "album": "The Colour and the Shape",
-    "duration": 250,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/2/2e/FooFighters-TheColourAndTheShape.jpg/220px-FooFighters-TheColourAndTheShape.jpg"
+    "title": "Smithereens [FazMusic.Net]",
+    "artist": "twenty one pilots [FazMusic.Net]",
+    "album": "Trench",
+    "duration": 177,
+    "coverUrl": ""
   },
   {
     "id": "29",
-    "title": "Best of You",
-    "artist": "Foo Fighters",
-    "album": "In Your Honor",
-    "duration": 262,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/4/43/Foo_Fighters_-_In_Your_Honor.jpg/220px-Foo_Fighters_-_In_Your_Honor.jpg"
+    "title": "The Hype [FazMusic.Net]",
+    "artist": "twenty one pilots [FazMusic.Net]",
+    "album": "Trench",
+    "duration": 265,
+    "coverUrl": ""
   },
   {
     "id": "30",
-    "title": "Learn to Fly",
-    "artist": "Foo Fighters",
-    "album": "There Is Nothing Left to Lose",
-    "duration": 238,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/0/0d/FooFighters-ThereIsNothingLeftToLose.jpg/220px-FooFighters-ThereIsNothingLeftToLose.jpg"
+    "title": "096. Twenty One Pilots - Ride",
+    "artist": "Unknown Artist",
+    "album": "Billboard Hot 100 [FazMusic.net]",
+    "duration": 215,
+    "coverUrl": ""
   },
   {
     "id": "31",
-    "title": "Californication",
-    "artist": "Red Hot Chili Peppers",
-    "album": "Californication",
-    "duration": 329,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/d/df/Red_Hot_Chili_Peppers_Californication.jpg/220px-Red_Hot_Chili_Peppers_Californication.jpg"
+    "title": "Bandito [FazMusic.Net]",
+    "artist": "twenty one pilots [FazMusic.Net]",
+    "album": "Trench",
+    "duration": 331,
+    "coverUrl": ""
   },
   {
     "id": "32",
-    "title": "Under the Bridge",
-    "artist": "Red Hot Chili Peppers",
-    "album": "Blood Sugar Sex Magik",
-    "duration": 264,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/2/2e/BloodSugarSexMagik.jpg/220px-BloodSugarSexMagik.jpg"
+    "title": "Guns for Hands",
+    "artist": "Twenty One Pilots",
+    "album": "Regional At Best",
+    "duration": 277,
+    "coverUrl": ""
   },
   {
     "id": "33",
-    "title": "Scar Tissue",
-    "artist": "Red Hot Chili Peppers",
-    "album": "Californication",
-    "duration": 216,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/d/df/Red_Hot_Chili_Peppers_Californication.jpg/220px-Red_Hot_Chili_Peppers_Californication.jpg"
+    "title": "Holding On to You",
+    "artist": "Twenty One Pilots",
+    "album": "Holding On To You - Single",
+    "duration": 264,
+    "coverUrl": ""
   },
   {
     "id": "34",
-    "title": "Do I Wanna Know?",
-    "artist": "Arctic Monkeys",
-    "album": "AM",
-    "duration": 272,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/0/0a/Arctic_Monkeys_-_AM.png/220px-Arctic_Monkeys_-_AM.png"
+    "title": "Hometown - Twenty One Pilots",
+    "artist": "Unknown Artist",
+    "album": "Unknown Album",
+    "duration": 235,
+    "coverUrl": ""
   },
   {
     "id": "35",
-    "title": "R U Mine?",
-    "artist": "Arctic Monkeys",
-    "album": "AM",
-    "duration": 201,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/0/0a/Arctic_Monkeys_-_AM.png/220px-Arctic_Monkeys_-_AM.png"
+    "title": "Lane Boy - Twenty One Pilots",
+    "artist": "Unknown Artist",
+    "album": "Unknown Album",
+    "duration": 253,
+    "coverUrl": ""
   },
   {
     "id": "36",
-    "title": "Mr. Brightside",
-    "artist": "The Killers",
-    "album": "Hot Fuss",
-    "duration": 222,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/2/28/The_Killers_-_Hot_Fuss.png/220px-The_Killers_-_Hot_Fuss.png"
+    "title": "Tear In My Heart - Twenty One Pilots",
+    "artist": "Unknown Artist",
+    "album": "Unknown Album",
+    "duration": 189,
+    "coverUrl": ""
   },
   {
     "id": "37",
-    "title": "Somebody Told Me",
-    "artist": "The Killers",
-    "album": "Hot Fuss",
-    "duration": 197,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/2/28/The_Killers_-_Hot_Fuss.png/220px-The_Killers_-_Hot_Fuss.png"
+    "title": "Trees",
+    "artist": "Unknown Artist",
+    "album": "Unknown Album",
+    "duration": 267,
+    "coverUrl": ""
   },
   {
     "id": "38",
-    "title": "Human",
-    "artist": "The Killers",
-    "album": "Day & Age",
-    "duration": 245,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/5/5f/The_Killers_-_Day_%26_Age.png/220px-The_Killers_-_Day_%26_Age.png"
+    "title": "Heavy Dirty Soul",
+    "artist": "Twenty One Pilots",
+    "album": "Unknown Album",
+    "duration": 233,
+    "coverUrl": ""
   },
   {
     "id": "39",
-    "title": "Song 2",
-    "artist": "Blur",
-    "album": "Blur",
-    "duration": 122,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/3/3c/Blur_-_Blur_%28album%29.png/220px-Blur_-_Blur_%28album%29.png"
+    "title": "Levitate [FazMusic.Net]",
+    "artist": "Twenty One Pilots [FazMusic.Net]",
+    "album": "Levitate (Single)",
+    "duration": 146,
+    "coverUrl": ""
   },
   {
     "id": "40",
-    "title": "Parklife",
-    "artist": "Blur",
-    "album": "Parklife",
-    "duration": 189,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/5/5d/Blur-Parklife.jpg/220px-Blur-Parklife.jpg"
+    "title": "Twenty One Pilots Migraine",
+    "artist": "Unknown Artist",
+    "album": "Unknown Album",
+    "duration": 239,
+    "coverUrl": ""
   },
   {
     "id": "41",
-    "title": "Uprising",
-    "artist": "Muse",
-    "album": "The Resistance",
-    "duration": 305,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/5/5f/Muse_The_Resistance.jpg/220px-Muse_The_Resistance.jpg"
+    "title": "Jumpsuit",
+    "artist": "Twenty One Pilots",
+    "album": "Tegos.ru",
+    "duration": 239,
+    "coverUrl": ""
   },
   {
     "id": "42",
-    "title": "Starlight",
-    "artist": "Muse",
-    "album": "Black Holes and Revelations",
-    "duration": 240,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/5/5e/Muse_Black_Holes_and_Revelations.png/220px-Muse_Black_Holes_and_Revelations.png"
+    "title": "My Blood [FazMusic.Net]",
+    "artist": "twenty one pilots [FazMusic.Net]",
+    "album": "Trench",
+    "duration": 229,
+    "coverUrl": ""
   },
   {
     "id": "43",
-    "title": "Supermassive Black Hole",
-    "artist": "Muse",
-    "album": "Black Holes and Revelations",
-    "duration": 208,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/5/5e/Muse_Black_Holes_and_Revelations.png/220px-Muse_Black_Holes_and_Revelations.png"
+    "title": "Nico and the Niners [ NewMusic.ws ]",
+    "artist": "twenty one pilots",
+    "album": "[wWw.NewMusic.Ws]",
+    "duration": 227,
+    "coverUrl": ""
   },
   {
     "id": "44",
-    "title": "Live Forever",
-    "artist": "Oasis",
-    "album": "Definitely Maybe",
-    "duration": 284,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/b/b1/Oasis_-_Definitely_Maybe.jpg/220px-Oasis_-_Definitely_Maybe.jpg"
-  },
-  {
-    "id": "45",
-    "title": "Supersonic",
-    "artist": "Oasis",
-    "album": "Definitely Maybe",
-    "duration": 283,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/b/b1/Oasis_-_Definitely_Maybe.jpg/220px-Oasis_-_Definitely_Maybe.jpg"
-  },
-  {
-    "id": "46",
-    "title": "Some Might Say",
-    "artist": "Oasis",
-    "album": "(What's the Story) Morning Glory?",
-    "duration": 328,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/4/4f/Oasis_-_%28What%27s_the_Story%29_Morning_Glory%3F.png/220px-Oasis_-_%28What%27s_the_Story%29_Morning_Glory%3F.png"
-  },
-  {
-    "id": "47",
-    "title": "One Step Closer",
-    "artist": "Linkin Park",
-    "album": "Hybrid Theory",
-    "duration": 157,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/2/2a/Linkin_Park_Hybrid_Theory_Album_Cover.jpg/220px-Linkin_Park_Hybrid_Theory_Album_Cover.jpg"
-  },
-  {
-    "id": "48",
-    "title": "Breaking the Habit",
-    "artist": "Linkin Park",
-    "album": "Meteora",
-    "duration": 196,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/0/0c/Linkin_Park_Meteora_Album_Cover.jpg/220px-Linkin_Park_Meteora_Album_Cover.jpg"
-  },
-  {
-    "id": "49",
-    "title": "21 Guns",
-    "artist": "Green Day",
-    "album": "21st Century Breakdown",
-    "duration": 320,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/4/42/21st_Century_Breakdown.jpg/220px-21st_Century_Breakdown.jpg"
-  },
-  {
-    "id": "50",
-    "title": "Holiday",
-    "artist": "Green Day",
-    "album": "American Idiot",
-    "duration": 232,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/4/4d/Green_Day_-_American_Idiot.png/220px-Green_Day_-_American_Idiot.png"
-  },
-  {
-    "id": "51",
-    "title": "In Bloom",
-    "artist": "Nirvana",
-    "album": "Nevermind",
-    "duration": 254,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/b/b7/NirvanaNevermindalbumcover.jpg/220px-NirvanaNevermindalbumcover.jpg"
-  },
-  {
-    "id": "52",
-    "title": "Heart-Shaped Box",
-    "artist": "Nirvana",
-    "album": "In Utero",
-    "duration": 281,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f2/Nirvana_-_In_Utero_cover.svg/220px-Nirvana_-_In_Utero_cover.svg.png"
-  },
-  {
-    "id": "53",
-    "title": "Clocks",
-    "artist": "Coldplay",
-    "album": "A Rush of Blood to the Head",
-    "duration": 307,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/4/42/Coldplay_-_A_Rush_of_Blood_to_the_Head.png/220px-Coldplay_-_A_Rush_of_Blood_to_the_Head.png"
-  },
-  {
-    "id": "54",
-    "title": "Adventure of a Lifetime",
-    "artist": "Coldplay",
-    "album": "A Head Full of Dreams",
-    "duration": 263,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/4/4a/Coldplay_-_A_Head_Full_of_Dreams.png/220px-Coldplay_-_A_Head_Full_of_Dreams.png"
-  },
-  {
-    "id": "55",
-    "title": "No Surprises",
-    "artist": "Radiohead",
-    "album": "OK Computer",
-    "duration": 228,
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/b/bb/Radioheadokcomputer.png/220px-Radioheadokcomputer.png"
+    "title": "Wake Up [no centre]",
+    "artist": "EDEN",
+    "album": "End Credits",
+    "duration": 280,
+    "coverUrl": ""
   }
 ]

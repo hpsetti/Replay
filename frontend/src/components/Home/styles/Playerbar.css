@@ -39,6 +39,20 @@
   background: var(--playerbar-track-bg);
 }
 
+.playerbar__art--placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  object-fit: none;
+}
+
+.playerbar__art-icon {
+  width: 28px;
+  height: 28px;
+  color: var(--playerbar-text-muted);
+  flex-shrink: 0;
+}
+
 .playerbar__track-info {
   display: flex;
   flex-direction: column;

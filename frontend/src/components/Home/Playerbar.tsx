@@ -1,5 +1,6 @@
 import { useState, useRef, useEffect } from "react";
 import { useSelector } from "react-redux";
+import type { RootState } from "../../store/store";
 import {
   IoPlaySkipBack,
   IoPlay,
@@ -10,10 +11,11 @@ import {
   IoShuffle,
   IoRepeat,
   IoList,
+  IoMusicalNotes,
 } from "react-icons/io5";
 import "./styles/Playerbar.css";
 
-import yellowMp3 from "../../assets/Coldplay - Yellow.mp3";
+const API_BASE = import.meta.env.VITE_API_URL ?? "";
 
 function formatDuration(seconds: number) {
   if (typeof seconds !== "number" || !Number.isFinite(seconds) || seconds < 0) {
@@ -28,17 +30,19 @@ function Playerbar() {
   const [isPlaying, setIsPlaying] = useState(false);
   // const [duration, setDuration] = useState(0);
   const audioRef = useRef(null);
-  const currentTrack = useSelector((state) => state.currentSong.song);
+  const currentTrack = useSelector((state: RootState) => state.currentSong.song);
 
   const [currentTime, setCurrentTime] = useState(0);
   const duration = currentTrack?.duration;
 
   const playSong = () => {
     const audio = audioRef.current as HTMLAudioElement | null;
-    setIsPlaying(!isPlaying);
-    if (audio && isPlaying) {
+    if (!audio) return;
+    const nextPlaying = !isPlaying;
+    setIsPlaying(nextPlaying);
+    if (nextPlaying) {
       audio.play();
-    } else if (audio && !isPlaying) {
+    } else {
       audio.pause();
     }
   };
@@ -58,8 +62,8 @@ function Playerbar() {
     if (currentTrack?.id) {
       audio.currentTime = 0;
       setCurrentTime(0);
-      audio.play();
       setIsPlaying(true);
+      audio.play().catch(() => setIsPlaying(false));
     }
 
     return () => {
@@ -67,11 +71,19 @@ function Playerbar() {
     };
   }, [currentTrack?.id]);
 
+  const streamSrc = currentTrack?.id ? `${API_BASE}/api/stream/${currentTrack.id}` : undefined;
+
   return (
     <footer className="playerbar">
-      <audio ref={audioRef} src={yellowMp3} />
+      <audio ref={audioRef} src={streamSrc} />
       <div className="playerbar__track">
-        <img src={currentTrack?.coverUrl} alt="" className="playerbar__art" />
+        {currentTrack?.coverUrl ? (
+          <img src={currentTrack.coverUrl} alt="" className="playerbar__art" />
+        ) : (
+          <div className="playerbar__art playerbar__art--placeholder" aria-hidden="true">
+            <IoMusicalNotes className="playerbar__art-icon" />
+          </div>
+        )}
         <div className="playerbar__track-info">
           <span className="playerbar__title">{currentTrack?.title}</span>
           <span className="playerbar__artist">{currentTrack?.artist}</span>
@@ -93,7 +105,7 @@ function Playerbar() {
             aria-label="Play"
             onClick={playSong}
           >
-            {isPlaying ? <IoPlay /> : <IoPause />}
+            {isPlaying ? <IoPause /> : <IoPlay />}
           </button>
           <button type="button" className="playerbar__btn" aria-label="Next">
             <IoPlaySkipForward />
@@ -106,11 +118,13 @@ function Playerbar() {
           <div className="playerbar__progress-bar">
             <div
               className="playerbar__progress-fill"
-              style={{ width: `${(currentTime / duration) * 100}%` }}
+              style={{
+                width: `${duration && duration > 0 ? (currentTime / duration) * 100 : 0}%`,
+              }}
             />
           </div>
           <span className="playerbar__time playerbar__time--total">
-            {formatDuration(duration)}
+            {formatDuration(duration ?? 0)}
           </span>
         </div>
       </div>
